@@ -18,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/4058ba2b-e5c6-4106-9dcb-59839
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+# guess-where-ai-masr-edition
